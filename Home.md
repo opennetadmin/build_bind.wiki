@@ -1,1 +1,1 @@
-Welcome to the build_bind wiki!
+[Install](install)
