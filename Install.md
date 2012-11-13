@@ -20,5 +20,5 @@ options {
     check-names slave ignore;
     check-names response ignore; 
 };
-include "/etc/named.conf.ona";
+include "/opt/ona/etc/bind/named.conf.ona";
 ```
