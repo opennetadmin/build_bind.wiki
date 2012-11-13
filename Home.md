@@ -1,1 +1,1 @@
-[Install](install)
+[Install](Install)
