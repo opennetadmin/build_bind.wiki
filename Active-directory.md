@@ -11,3 +11,5 @@ Lets say your primary company DNS domain is called `mycompany.com`.  This is how
 The bottom line is AD is required these days in a M$ world. I choose to let it happen on the side and get some of the benefit it gives such as SRV records that automatically get managed.  I however prefer to control much of my environment explicitly within ONA so I can get a clearer picture of what I have.  There is much more that can be said on this topic, and hopefully I'll update this page from time to time with more information.  
 
 For further reference, here is a [good article on serverfault.com](http://serverfault.com/questions/71052/choosing-local-versus-public-domain-name-for-active-directory) that discusses the whole `corp.` and `.local` scenarios.  Ohh, and BTW.. DONT EVER USE .LOCAL.. it will bite you later.  It's only helpful for use in your home network.
+
+You might also look at the note about [ONA and Dynamic updates](dynamic-updates)
