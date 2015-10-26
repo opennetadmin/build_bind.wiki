@@ -1,6 +1,6 @@
 # Install
 
---ADD MORE HERE!--
+Please refer to the [main README](https://github.com/opennetadmin/build_bind) file for basic install notes.
 
 ## check-names and underscores
 
